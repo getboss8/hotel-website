@@ -1,0 +1,39 @@
+<svg width="450" height="440" viewBox="0 0 450 440" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad-2277" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(15)">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="weave-2277" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="40" height="40" fill="none"/>
+      <path d="M0 20 L40 20" stroke="#D4AF37" stroke-width="1" opacity="0.08"/>
+      <path d="M20 0 L20 40" stroke="#D4AF37" stroke-width="1" opacity="0.08"/>
+      <path d="M0 0 L40 40" stroke="#D4AF37" stroke-width="0.6" opacity="0.06"/>
+      <path d="M40 0 L0 40" stroke="#D4AF37" stroke-width="0.6" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="450" height="440" fill="url(#grad-2277)"/>
+  <rect width="450" height="440" fill="url(#weave-2277)"/>
+
+  <!-- Corner gold thread accents -->
+  <path d="M0 0 L81.0 0 L0 79.2 Z" fill="#D4AF37" opacity="0.08"/>
+  <path d="M450 440 L369.0 440 L450 360.8 Z" fill="#D4AF37" opacity="0.08"/>
+
+  <!-- Border frame -->
+  <rect x="14" y="14" width="422" height="412" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.35"/>
+
+  <!-- Icon -->
+  <g transform="translate(176.6,154.0)">
+    <svg width="96.8" height="96.8" viewBox="0 0 100 100">
+      <path d="M20 80 L20 40 L50 20 L80 40 L80 80 M35 80 L35 55 L65 55 L65 80 M20 80 L80 80" fill="none" stroke="#D4AF37" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+    </svg>
+  </g>
+
+  <!-- Label -->
+  <text x="50%" y="316.8" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="19.8" fill="#FFFFFF" letter-spacing="1" opacity="0.95">Lobby</text>
+  <text x="50%" y="350.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.68" fill="#E8C967" letter-spacing="3" opacity="0.8">JOWHARA HOTEL</text>
+
+  <!-- corner dimension watermark -->
+  <text x="434" y="428" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#FFFFFF" opacity="0.25">450&#215;440</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad-7165" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(30)">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="weave-7165" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="40" height="40" fill="none"/>
+      <path d="M0 20 L40 20" stroke="#D4AF37" stroke-width="1" opacity="0.08"/>
+      <path d="M20 0 L20 40" stroke="#D4AF37" stroke-width="1" opacity="0.08"/>
+      <path d="M0 0 L40 40" stroke="#D4AF37" stroke-width="0.6" opacity="0.06"/>
+      <path d="M40 0 L0 40" stroke="#D4AF37" stroke-width="0.6" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="300" height="300" fill="url(#grad-7165)"/>
+  <rect width="300" height="300" fill="url(#weave-7165)"/>
+
+  <!-- Corner gold thread accents -->
+  <path d="M0 0 L54.0 0 L0 54.0 Z" fill="#D4AF37" opacity="0.08"/>
+  <path d="M300 300 L246.0 300 L300 246.0 Z" fill="#D4AF37" opacity="0.08"/>
+
+  <!-- Border frame -->
+  <rect x="14" y="14" width="272" height="272" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.35"/>
+
+  <!-- Icon -->
+  <g transform="translate(117.0,105.0)">
+    <svg width="66.0" height="66.0" viewBox="0 0 100 100">
+      <path d="M25 40 L70 40 L67 75 L28 75 Z M70 45 L82 45 Q88 45 88 55 Q88 65 78 65 L70 65 M40 25 Q35 30 40 35 M50 22 Q45 28 50 33 M60 25 Q55 30 60 35" fill="none" stroke="#D4AF37" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+    </svg>
+  </g>
+
+  <!-- Label -->
+  <text x="50%" y="216.0" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="14" fill="#FFFFFF" letter-spacing="1" opacity="0.95">Camel Milk</text>
+  <text x="50%" y="244.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#E8C967" letter-spacing="3" opacity="0.8">JOWHARA HOTEL</text>
+
+  <!-- corner dimension watermark -->
+  <text x="284" y="288" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#FFFFFF" opacity="0.25">300&#215;300</text>
+</svg>

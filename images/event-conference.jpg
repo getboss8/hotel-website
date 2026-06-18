@@ -1,0 +1,39 @@
+<svg width="700" height="760" viewBox="0 0 700 760" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad-3509" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(45)">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="weave-3509" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="40" height="40" fill="none"/>
+      <path d="M0 20 L40 20" stroke="#D4AF37" stroke-width="1" opacity="0.08"/>
+      <path d="M20 0 L20 40" stroke="#D4AF37" stroke-width="1" opacity="0.08"/>
+      <path d="M0 0 L40 40" stroke="#D4AF37" stroke-width="0.6" opacity="0.06"/>
+      <path d="M40 0 L0 40" stroke="#D4AF37" stroke-width="0.6" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="700" height="760" fill="url(#grad-3509)"/>
+  <rect width="700" height="760" fill="url(#weave-3509)"/>
+
+  <!-- Corner gold thread accents -->
+  <path d="M0 0 L126.0 0 L0 136.79999999999998 Z" fill="#D4AF37" opacity="0.08"/>
+  <path d="M700 760 L574.0 760 L700 623.2 Z" fill="#D4AF37" opacity="0.08"/>
+
+  <!-- Border frame -->
+  <rect x="14" y="14" width="672" height="732" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.35"/>
+
+  <!-- Icon -->
+  <g transform="translate(273.0,272.6)">
+    <svg width="154.0" height="154.0" viewBox="0 0 100 100">
+      <path d="M15 30 L85 30 L85 70 L15 70 Z M15 30 L50 50 L85 30 M30 80 L30 70 M70 80 L70 70 M25 80 L75 80" fill="none" stroke="#D4AF37" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+    </svg>
+  </g>
+
+  <!-- Label -->
+  <text x="50%" y="547.1999999999999" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="31.5" fill="#FFFFFF" letter-spacing="1" opacity="0.95">Conference</text>
+  <text x="50%" y="592.6999999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="15.399999999999999" fill="#E8C967" letter-spacing="3" opacity="0.8">JOWHARA HOTEL</text>
+
+  <!-- corner dimension watermark -->
+  <text x="684" y="748" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#FFFFFF" opacity="0.25">700&#215;760</text>
+</svg>

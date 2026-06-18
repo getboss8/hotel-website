@@ -1,0 +1,39 @@
+<svg width="450" height="900" viewBox="0 0 450 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad-1105" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(0)">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="weave-1105" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="40" height="40" fill="none"/>
+      <path d="M0 20 L40 20" stroke="#D4AF37" stroke-width="1" opacity="0.08"/>
+      <path d="M20 0 L20 40" stroke="#D4AF37" stroke-width="1" opacity="0.08"/>
+      <path d="M0 0 L40 40" stroke="#D4AF37" stroke-width="0.6" opacity="0.06"/>
+      <path d="M40 0 L0 40" stroke="#D4AF37" stroke-width="0.6" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="450" height="900" fill="url(#grad-1105)"/>
+  <rect width="450" height="900" fill="url(#weave-1105)"/>
+
+  <!-- Corner gold thread accents -->
+  <path d="M0 0 L81.0 0 L0 162.0 Z" fill="#D4AF37" opacity="0.08"/>
+  <path d="M450 900 L369.0 900 L450 738.0 Z" fill="#D4AF37" opacity="0.08"/>
+
+  <!-- Border frame -->
+  <rect x="14" y="14" width="422" height="872" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.35"/>
+
+  <!-- Icon -->
+  <g transform="translate(175.5,364.5)">
+    <svg width="99.0" height="99.0" viewBox="0 0 100 100">
+      <path d="M15 60 L15 75 M85 60 L85 75 M15 60 L85 60 L85 45 L55 45 L55 35 L20 35 L20 45 L15 45 Z M20 45 L20 60" fill="none" stroke="#D4AF37" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+    </svg>
+  </g>
+
+  <!-- Label -->
+  <text x="50%" y="648.0" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="20.25" fill="#FFFFFF" letter-spacing="1" opacity="0.95">Suite Bedroom</text>
+  <text x="50%" y="682.25" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.899999999999999" fill="#E8C967" letter-spacing="3" opacity="0.8">JOWHARA HOTEL</text>
+
+  <!-- corner dimension watermark -->
+  <text x="434" y="888" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#FFFFFF" opacity="0.25">450&#215;900</text>
+</svg>

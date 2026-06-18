@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== SEO META TAGS ===== -->
+  <title>Photo Gallery | Jowhara Hotel Somalia</title>
+  <meta name="description" content="Browse photos of Jowhara Hotel's rooms, restaurant, facilities, and events in Jowhar, Somalia. See why guests fall in love with our luxury property.">
+  <meta name="keywords" content="Jowhara Hotel gallery, hotel photos Jowhar, Somalia hotel images, luxury hotel pictures">
+  <meta name="author" content="Jowhara Hotel">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jowharahotel.so/gallery.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Photo Gallery | Jowhara Hotel">
+  <meta property="og:description" content="Browse photos of Jowhara Hotel's rooms, restaurant, and facilities in Jowhar, Somalia.">
+  <meta property="og:image" content="https://jowharahotel.so/images/og-cover.jpg">
+  <meta property="og:url" content="https://jowharahotel.so/gallery.html">
+  <meta property="og:site_name" content="Jowhara Hotel">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="preloader">
+    <div class="preloader-emblem">JOWHARA</div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-gem"></i>
+        Jowhara<span>Hotel</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="restaurant.html">Restaurant</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+        <div class="nav-cta-mobile">
+          <a href="contact.html" class="btn btn-primary btn-sm">Book Now</a>
+        </div>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-primary btn-sm">
+          <i class="fa-solid fa-calendar-check"></i> Book Now
+        </a>
+      </div>
+
+      <button class="hamburger" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav-overlay"></div>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="hero-bg" style="background-image:url('images/gallery-hero.jpg');"></div>
+    <div class="hero-content">
+      <p class="section-label">Visual Tour</p>
+      <h1 class="text-white">Photo Gallery</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span>Gallery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery-main">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Take a Look Inside</p>
+        <h2>Moments Captured at Jowhara Hotel</h2>
+        <p>Explore our rooms, dining spaces, facilities, and the unforgettable events hosted within our walls.</p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar fade-in">
+        <button class="gallery-filter-btn filter-btn active" data-filter="all">All</button>
+        <button class="gallery-filter-btn filter-btn" data-filter="rooms">Rooms</button>
+        <button class="gallery-filter-btn filter-btn" data-filter="restaurant">Restaurant</button>
+        <button class="gallery-filter-btn filter-btn" data-filter="facilities">Facilities</button>
+        <button class="gallery-filter-btn filter-btn" data-filter="events">Events</button>
+      </div>
+
+      <!-- Masonry Gallery Grid -->
+      <div class="gallery-grid fade-in">
+
+        <div class="gallery-item wide" data-category="facilities">
+          <img src="images/gallery-exterior.jpg" alt="Jowhara Hotel exterior at dusk" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Hotel Exterior</h5></div>
+        </div>
+
+        <div class="gallery-item" data-category="facilities">
+          <img src="images/gallery-lobby.jpg" alt="Grand lobby with chandelier" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Grand Lobby</h5></div>
+        </div>
+
+        <div class="gallery-item tall" data-category="rooms">
+          <img src="images/gallery-suite-bedroom.jpg" alt="Presidential suite bedroom" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Presidential Suite Bedroom</h5></div>
+        </div>
+
+        <div class="gallery-item" data-category="restaurant">
+          <img src="images/gallery-restaurant-dining.jpg" alt="Restaurant dining area" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Restaurant Dining Area</h5></div>
+        </div>
+
+        <div class="gallery-item" data-category="facilities">
+          <img src="images/gallery-pool.jpg" alt="Outdoor swimming pool" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Swimming Pool</h5></div>
+        </div>
+
+        <div class="gallery-item wide" data-category="events">
+          <img src="images/gallery-conference.jpg" alt="Conference hall set up for a meeting" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Conference Hall</h5></div>
+        </div>
+
+        <div class="gallery-item" data-category="rooms">
+          <img src="images/gallery-deluxe-room.jpg" alt="Deluxe room interior" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Deluxe Room</h5></div>
+        </div>
+
+        <div class="gallery-item tall" data-category="restaurant">
+          <img src="images/gallery-chef-plating.jpg" alt="Chef plating a dish" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Culinary Craft</h5></div>
+        </div>
+
+        <div class="gallery-item" data-category="events">
+          <img src="images/gallery-wedding-setup.jpg" alt="Wedding event decor" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Wedding Celebration</h5></div>
+        </div>
+
+        <div class="gallery-item" data-category="facilities">
+          <img src="images/gallery-garden.jpg" alt="Hotel garden courtyard" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Garden Courtyard</h5></div>
+        </div>
+
+        <div class="gallery-item wide" data-category="rooms">
+          <img src="images/gallery-suite-lounge.jpg" alt="Executive suite lounge area" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Suite Lounge</h5></div>
+        </div>
+
+        <div class="gallery-item" data-category="events">
+          <img src="images/gallery-business-meeting.jpg" alt="Business meeting in progress" loading="lazy">
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i><h5>Business Meeting</h5></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox">
+    <button class="lightbox-close" aria-label="Close lightbox"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+    <img src="" alt="">
+    <button class="lightbox-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <!-- ===== CTA ===== -->
+  <section id="cta">
+    <div class="cta-banner fade-in">
+      <div class="cta-banner-content">
+        <h2>See It for Yourself</h2>
+        <p>Photos only tell part of the story. Book your stay and experience Jowhara Hotel in person.</p>
+        <a href="contact.html" class="btn btn-primary">
+          <i class="fa-solid fa-calendar-check"></i> Reserve Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="footer-logo">
+            <i class="fa-solid fa-gem"></i> Jowhara<span class="text-gold">Hotel</span>
+          </a>
+          <p>Jowhara Hotel offers refined luxury and warm Somali hospitality in the heart of Jowhar, Somalia. Your comfort is our promise.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="rooms.html">Rooms &amp; Suites</a>
+            <a href="restaurant.html">Restaurant</a>
+            <a href="events.html">Events</a>
+            <a href="gallery.html">Gallery</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Our Services</h5>
+          <div class="footer-links">
+            <a href="rooms.html">Luxury Rooms</a>
+            <a href="restaurant.html">Fine Dining</a>
+            <a href="events.html">Conference Hall</a>
+            <a href="contact.html">Airport Pickup</a>
+            <a href="contact.html">24/7 Support</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contact Info</h5>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Jowhar, Somalia</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+252 xx xxx xxxx</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@jowharahotel.so</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Jowhara Hotel. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
